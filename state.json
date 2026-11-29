@@ -1,13 +1,11 @@
 {
   "finance_queue": [
-    "Dollar-Cost Averaging (DCA)",
     "The VIX (Fear Index)",
     "Dividend Yield and Payout Ratio",
     "Short Interest and Days to Cover"
   ],
-  "finance_last": "Earnings Per Share (EPS)",
+  "finance_last": "Dollar-Cost Averaging (DCA)",
   "leetcode_queue": [
-    "300. Longest Increasing Subsequence [1D DP]",
     "3. Longest Substring Without Repeating Characters [Sliding Window]",
     "417. Pacific Atlantic Water Flow [Graphs]",
     "21. Merge Two Sorted Lists [Linked List]",
@@ -97,9 +95,8 @@
     "143. Reorder List [Linked List]",
     "973. K Closest Points to Origin [Heap]"
   ],
-  "leetcode_last": "309. Best Time to Buy and Sell Stock with Cooldown [2D DP]",
+  "leetcode_last": "300. Longest Increasing Subsequence [1D DP]",
   "tech_queue": [
-    "Event-Driven Architecture",
     "Rate Limiting Algorithms (Token Bucket, Leaky Bucket)",
     "Blue-Green vs Canary Deployments",
     "LLM RAG Architecture",
@@ -107,9 +104,8 @@
     "Caching Strategies (Cache-aside, Write-through, Write-back)",
     "Database Indexing Strategies"
   ],
-  "tech_last": "CAP Theorem",
+  "tech_last": "Event-Driven Architecture",
   "photography_queue": [
-    "Landscape — Foreground Interest and Depth [Landscape]",
     "Landscape — Focus Stacking for Maximum Sharpness [Landscape]",
     "Video — Dolly Zoom (Vertigo Effect) Technique [Video]",
     "Landscape — Golden Hour and Blue Hour Timing [Landscape]",
@@ -185,9 +181,8 @@
     "Street — Lens Choice for Street: 28mm vs 35mm vs 50mm [Street]",
     "Street — Zone Focusing for Fast Candid Shots [Street]"
   ],
-  "photography_last": "Post — Lightroom RAW Editing Workflow [Post-Processing]",
+  "photography_last": "Landscape — Foreground Interest and Depth [Landscape]",
   "youtube_queue": [
-    "生活 — Day in the Life 影片的腳本與節奏設計 [生活]",
     "Filmora — AI 降噪與人聲增強功能 [Filmora]",
     "開箱 — 科技開箱影片的 5 段腳本公式 [開箱]",
     "生活 — 如何拍「一個人生活」Vlog：獨居 / 自炊 / 日常 [生活]",
@@ -213,5 +208,5 @@
     "Filmora — 轉場效果的選擇與克制使用原則 [Filmora]",
     "生活 — 生活 Vlog 的剪輯節奏：快切 vs 留白 [生活]"
   ],
-  "youtube_last": "開箱 — 如何用 Sony A7C 拍出質感開箱影片 [開箱]"
+  "youtube_last": "生活 — Day in the Life 影片的腳本與節奏設計 [生活]"
 }
