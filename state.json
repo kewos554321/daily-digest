@@ -1,11 +1,9 @@
 {
   "finance_queue": [
-    "Dividend Yield and Payout Ratio",
     "Short Interest and Days to Cover"
   ],
-  "finance_last": "The VIX (Fear Index)",
+  "finance_last": "Dividend Yield and Payout Ratio",
   "leetcode_queue": [
-    "417. Pacific Atlantic Water Flow [Graphs]",
     "21. Merge Two Sorted Lists [Linked List]",
     "141. Linked List Cycle [Linked List]",
     "226. Invert Binary Tree [Trees]",
@@ -93,17 +91,15 @@
     "143. Reorder List [Linked List]",
     "973. K Closest Points to Origin [Heap]"
   ],
-  "leetcode_last": "3. Longest Substring Without Repeating Characters [Sliding Window]",
+  "leetcode_last": "417. Pacific Atlantic Water Flow [Graphs]",
   "tech_queue": [
-    "Blue-Green vs Canary Deployments",
     "LLM RAG Architecture",
     "Vector Databases and Embeddings",
     "Caching Strategies (Cache-aside, Write-through, Write-back)",
     "Database Indexing Strategies"
   ],
-  "tech_last": "Rate Limiting Algorithms (Token Bucket, Leaky Bucket)",
+  "tech_last": "Blue-Green vs Canary Deployments",
   "photography_queue": [
-    "Video — Dolly Zoom (Vertigo Effect) Technique [Video]",
     "Landscape — Golden Hour and Blue Hour Timing [Landscape]",
     "Color — Warm vs Cool Color Temperature Mood [Color Theory]",
     "Exposure — Exposure Compensation in Tricky Situations [Exposure]",
@@ -177,9 +173,8 @@
     "Street — Lens Choice for Street: 28mm vs 35mm vs 50mm [Street]",
     "Street — Zone Focusing for Fast Candid Shots [Street]"
   ],
-  "photography_last": "Landscape — Focus Stacking for Maximum Sharpness [Landscape]",
+  "photography_last": "Video — Dolly Zoom (Vertigo Effect) Technique [Video]",
   "youtube_queue": [
-    "開箱 — 科技開箱影片的 5 段腳本公式 [開箱]",
     "生活 — 如何拍「一個人生活」Vlog：獨居 / 自炊 / 日常 [生活]",
     "生活 — Morning Routine / Night Routine 影片公式 [生活]",
     "剪輯 — 字幕設計：字型 / 位置 / 動畫風格 [剪輯]",
@@ -203,5 +198,5 @@
     "Filmora — 轉場效果的選擇與克制使用原則 [Filmora]",
     "生活 — 生活 Vlog 的剪輯節奏：快切 vs 留白 [生活]"
   ],
-  "youtube_last": "Filmora — AI 降噪與人聲增強功能 [Filmora]"
+  "youtube_last": "開箱 — 科技開箱影片的 5 段腳本公式 [開箱]"
 }
