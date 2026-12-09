@@ -1,6 +1,5 @@
 {
   "finance_queue": [
-    "Revenue vs. Net Income",
     "Free Cash Flow (FCF)",
     "Market Capitalization tiers (Large/Mid/Small cap)",
     "Dollar-Cost Averaging (DCA)",
@@ -15,9 +14,8 @@
     "Dividend Yield and Payout Ratio",
     "Sector rotation strategy"
   ],
-  "finance_last": "Earnings Per Share (EPS)",
+  "finance_last": "Revenue vs. Net Income",
   "leetcode_queue": [
-    "435. Non-overlapping Intervals [Intervals]",
     "136. Single Number [Bit Manipulation]",
     "22. Generate Parentheses [Stack]",
     "19. Remove Nth Node From End of List [Linked List]",
@@ -97,9 +95,8 @@
     "143. Reorder List [Linked List]",
     "973. K Closest Points to Origin [Heap]"
   ],
-  "leetcode_last": "25. Reverse Nodes in K-Group [Linked List]",
+  "leetcode_last": "435. Non-overlapping Intervals [Intervals]",
   "tech_queue": [
-    "gRPC vs REST vs GraphQL",
     "CQRS and Event Sourcing",
     "Caching Strategies (Cache-aside, Write-through, Write-back)",
     "Zero-downtime Database Migrations",
@@ -117,9 +114,8 @@
     "Distributed Transactions and the Saga Pattern",
     "Blue-Green vs Canary Deployments"
   ],
-  "tech_last": "Event-Driven Architecture",
+  "tech_last": "gRPC vs REST vs GraphQL",
   "photography_queue": [
-    "Exposure — ISO Noise and Sony A7C High-ISO Performance [Exposure]",
     "Sony A7C — Best Lens Pairings: FE 85mm, 50mm, 35mm, 24mm [Sony A7C]",
     "Sony A7C — AF Tracking Sensitivity and Subject Switch Settings [Sony A7C]",
     "Gear — CPL Filter: How and When to Use It [Gear]",
@@ -185,9 +181,8 @@
     "Street — Lens Choice for Street: 28mm vs 35mm vs 50mm [Street]",
     "Street — Zone Focusing for Fast Candid Shots [Street]"
   ],
-  "photography_last": "Post — RAW vs JPEG: Pros and Cons in Practice [Post-Processing]",
+  "photography_last": "Exposure — ISO Noise and Sony A7C High-ISO Performance [Exposure]",
   "youtube_queue": [
-    "策略 — YouTube SEO：標題 / 描述 / 標籤 / 章節 [策略]",
     "Filmora — 關鍵影格動畫：標題與圖層動態效果 [Filmora]",
     "剪輯 — 音頻處理：人聲 EQ / 降噪 / 壓縮基礎 [剪輯]",
     "AI 剪輯 — ElevenLabs AI 配音：製作旁白不需出鏡 [AI剪輯]",
@@ -203,5 +198,5 @@
     "Filmora — 轉場效果的選擇與克制使用原則 [Filmora]",
     "生活 — 生活 Vlog 的剪輯節奏：快切 vs 留白 [生活]"
   ],
-  "youtube_last": "Script — 轉場口播技巧：如何讓觀眾一直看下去 [腳本]"
+  "youtube_last": "策略 — YouTube SEO：標題 / 描述 / 標籤 / 章節 [策略]"
 }
