@@ -1,6 +1,5 @@
 {
   "finance_queue": [
-    "Free Cash Flow (FCF)",
     "Market Capitalization tiers (Large/Mid/Small cap)",
     "Dollar-Cost Averaging (DCA)",
     "Price-to-Book (P/B) Ratio",
@@ -14,9 +13,8 @@
     "Dividend Yield and Payout Ratio",
     "Sector rotation strategy"
   ],
-  "finance_last": "Revenue vs. Net Income",
+  "finance_last": "Free Cash Flow (FCF)",
   "leetcode_queue": [
-    "136. Single Number [Bit Manipulation]",
     "22. Generate Parentheses [Stack]",
     "19. Remove Nth Node From End of List [Linked List]",
     "17. Letter Combinations of a Phone Number [Backtracking]",
@@ -95,9 +93,8 @@
     "143. Reorder List [Linked List]",
     "973. K Closest Points to Origin [Heap]"
   ],
-  "leetcode_last": "435. Non-overlapping Intervals [Intervals]",
+  "leetcode_last": "136. Single Number [Bit Manipulation]",
   "tech_queue": [
-    "CQRS and Event Sourcing",
     "Caching Strategies (Cache-aside, Write-through, Write-back)",
     "Zero-downtime Database Migrations",
     "API Versioning Strategies",
@@ -114,9 +111,8 @@
     "Distributed Transactions and the Saga Pattern",
     "Blue-Green vs Canary Deployments"
   ],
-  "tech_last": "gRPC vs REST vs GraphQL",
+  "tech_last": "CQRS and Event Sourcing",
   "photography_queue": [
-    "Sony A7C — Best Lens Pairings: FE 85mm, 50mm, 35mm, 24mm [Sony A7C]",
     "Sony A7C — AF Tracking Sensitivity and Subject Switch Settings [Sony A7C]",
     "Gear — CPL Filter: How and When to Use It [Gear]",
     "Video — Tracking Shot vs Static Shot Storytelling [Video]",
@@ -181,9 +177,8 @@
     "Street — Lens Choice for Street: 28mm vs 35mm vs 50mm [Street]",
     "Street — Zone Focusing for Fast Candid Shots [Street]"
   ],
-  "photography_last": "Exposure — ISO Noise and Sony A7C High-ISO Performance [Exposure]",
+  "photography_last": "Sony A7C — Best Lens Pairings: FE 85mm, 50mm, 35mm, 24mm [Sony A7C]",
   "youtube_queue": [
-    "Filmora — 關鍵影格動畫：標題與圖層動態效果 [Filmora]",
     "剪輯 — 音頻處理：人聲 EQ / 降噪 / 壓縮基礎 [剪輯]",
     "AI 剪輯 — ElevenLabs AI 配音：製作旁白不需出鏡 [AI剪輯]",
     "Filmora — 色彩校正：LUT 套用與 Color Wheels 使用 [Filmora]",
@@ -198,5 +193,5 @@
     "Filmora — 轉場效果的選擇與克制使用原則 [Filmora]",
     "生活 — 生活 Vlog 的剪輯節奏：快切 vs 留白 [生活]"
   ],
-  "youtube_last": "策略 — YouTube SEO：標題 / 描述 / 標籤 / 章節 [策略]"
+  "youtube_last": "Filmora — 關鍵影格動畫：標題與圖層動態效果 [Filmora]"
 }
