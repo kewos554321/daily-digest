@@ -1,6 +1,5 @@
 {
   "finance_queue": [
-    "Index Fund vs. ETF differences",
     "Bond yield and its inverse relationship with price",
     "Gross Margin and Operating Margin",
     "52-Week High/Low and Moving Averages",
@@ -8,9 +7,8 @@
     "Dividend Yield and Payout Ratio",
     "Sector rotation strategy"
   ],
-  "finance_last": "How to read an earnings report",
+  "finance_last": "Index Fund vs. ETF differences",
   "leetcode_queue": [
-    "48. Rotate Image [Math & Geometry]",
     "125. Valid Palindrome [Two Pointers]",
     "55. Jump Game [Greedy]",
     "252. Meeting Rooms [Intervals]",
@@ -83,9 +81,8 @@
     "143. Reorder List [Linked List]",
     "973. K Closest Points to Origin [Heap]"
   ],
-  "leetcode_last": "424. Longest Repeating Character Replacement [Sliding Window]",
+  "leetcode_last": "48. Rotate Image [Math & Geometry]",
   "tech_queue": [
-    "OAuth 2.0 and JWT internals",
     "Message Queues (Kafka vs RabbitMQ)",
     "LLM RAG Architecture",
     "Rate Limiting Algorithms (Token Bucket, Leaky Bucket)",
@@ -96,9 +93,8 @@
     "Distributed Transactions and the Saga Pattern",
     "Blue-Green vs Canary Deployments"
   ],
-  "tech_last": "Database Connection Pooling",
+  "tech_last": "OAuth 2.0 and JWT internals",
   "photography_queue": [
-    "Light — Dynamic Range and Avoiding Blown Highlights [Light]",
     "Exposure — Aperture Priority vs Manual Mode in the Field [Exposure]",
     "Composition — Symmetry and Reflections [Composition]",
     "Portrait — Posing Techniques for Flattering Angles [Portrait]",
@@ -157,9 +153,8 @@
     "Street — Lens Choice for Street: 28mm vs 35mm vs 50mm [Street]",
     "Street — Zone Focusing for Fast Candid Shots [Street]"
   ],
-  "photography_last": "Color — Complementary Colors in Photography [Color Theory]",
+  "photography_last": "Light — Dynamic Range and Avoiding Blown Highlights [Light]",
   "youtube_queue": [
-    "AI 剪輯 — Adobe Premiere Auto Reframe 與 AI 語音降噪 [AI剪輯]",
     "AI 剪輯 — ChatGPT 輔助腳本：從主題到逐字稿的流程 [AI剪輯]",
     "剪輯 — 4K 素材剪輯工作流程與代理檔設定 [剪輯]",
     "Filmora — 音樂與音效庫：免版權素材直接使用 [Filmora]",
@@ -168,5 +163,5 @@
     "Filmora — 轉場效果的選擇與克制使用原則 [Filmora]",
     "生活 — 生活 Vlog 的剪輯節奏：快切 vs 留白 [生活]"
   ],
-  "youtube_last": "剪輯 — End Screen 和 Cards 的策略性放置 [剪輯]"
+  "youtube_last": "AI 剪輯 — Adobe Premiere Auto Reframe 與 AI 語音降噪 [AI剪輯]"
 }
