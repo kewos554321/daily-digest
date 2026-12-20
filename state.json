@@ -1,13 +1,11 @@
 {
   "finance_queue": [
-    "52-Week High/Low and Moving Averages",
     "Beta and Volatility",
     "Dividend Yield and Payout Ratio",
     "Sector rotation strategy"
   ],
-  "finance_last": "Gross Margin and Operating Margin",
+  "finance_last": "52-Week High/Low and Moving Averages",
   "leetcode_queue": [
-    "252. Meeting Rooms [Intervals]",
     "543. Diameter of Binary Tree [Trees]",
     "739. Daily Temperatures [Stack]",
     "134. Gas Station [Greedy]",
@@ -77,9 +75,8 @@
     "143. Reorder List [Linked List]",
     "973. K Closest Points to Origin [Heap]"
   ],
-  "leetcode_last": "55. Jump Game [Greedy]",
+  "leetcode_last": "252. Meeting Rooms [Intervals]",
   "tech_queue": [
-    "Rate Limiting Algorithms (Token Bucket, Leaky Bucket)",
     "Observability: Metrics, Logs, Traces",
     "Database Indexing Strategies",
     "CAP Theorem",
@@ -87,9 +84,8 @@
     "Distributed Transactions and the Saga Pattern",
     "Blue-Green vs Canary Deployments"
   ],
-  "tech_last": "LLM RAG Architecture",
+  "tech_last": "Rate Limiting Algorithms (Token Bucket, Leaky Bucket)",
   "photography_queue": [
-    "Portrait — Posing Techniques for Flattering Angles [Portrait]",
     "Exposure — Metering Modes: Spot vs Matrix vs Center-Weighted [Exposure]",
     "Sony A7C — Custom Button Setup for Efficient Shooting [Sony A7C]",
     "Special — Shooting Coffee and Beverages (Splash, Steam) [Special]",
@@ -145,13 +141,12 @@
     "Street — Lens Choice for Street: 28mm vs 35mm vs 50mm [Street]",
     "Street — Zone Focusing for Fast Candid Shots [Street]"
   ],
-  "photography_last": "Composition — Symmetry and Reflections [Composition]",
+  "photography_last": "Portrait — Posing Techniques for Flattering Angles [Portrait]",
   "youtube_queue": [
-    "Filmora — 音樂與音效庫：免版權素材直接使用 [Filmora]",
     "AI 剪輯 — Topaz Video AI：低畫質素材升解析度 [AI剪輯]",
     "Script — 說故事結構：英雄旅程套用在 Vlog [腳本]",
     "Filmora — 轉場效果的選擇與克制使用原則 [Filmora]",
     "生活 — 生活 Vlog 的剪輯節奏：快切 vs 留白 [生活]"
   ],
-  "youtube_last": "剪輯 — 4K 素材剪輯工作流程與代理檔設定 [剪輯]"
+  "youtube_last": "Filmora — 音樂與音效庫：免版權素材直接使用 [Filmora]"
 }
