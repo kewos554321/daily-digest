@@ -1,12 +1,10 @@
 {
   "finance_queue": [
-    "Beta and Volatility",
     "Dividend Yield and Payout Ratio",
     "Sector rotation strategy"
   ],
-  "finance_last": "52-Week High/Low and Moving Averages",
+  "finance_last": "Beta and Volatility",
   "leetcode_queue": [
-    "543. Diameter of Binary Tree [Trees]",
     "739. Daily Temperatures [Stack]",
     "134. Gas Station [Greedy]",
     "131. Palindrome Partitioning [Backtracking]",
@@ -75,18 +73,16 @@
     "143. Reorder List [Linked List]",
     "973. K Closest Points to Origin [Heap]"
   ],
-  "leetcode_last": "252. Meeting Rooms [Intervals]",
+  "leetcode_last": "543. Diameter of Binary Tree [Trees]",
   "tech_queue": [
-    "Observability: Metrics, Logs, Traces",
     "Database Indexing Strategies",
     "CAP Theorem",
     "Kubernetes Pod Scheduling",
     "Distributed Transactions and the Saga Pattern",
     "Blue-Green vs Canary Deployments"
   ],
-  "tech_last": "Rate Limiting Algorithms (Token Bucket, Leaky Bucket)",
+  "tech_last": "Observability: Metrics, Logs, Traces",
   "photography_queue": [
-    "Exposure — Metering Modes: Spot vs Matrix vs Center-Weighted [Exposure]",
     "Sony A7C — Custom Button Setup for Efficient Shooting [Sony A7C]",
     "Special — Shooting Coffee and Beverages (Splash, Steam) [Special]",
     "Video — Rack Focus and Pull Focus Techniques [Video]",
@@ -141,12 +137,11 @@
     "Street — Lens Choice for Street: 28mm vs 35mm vs 50mm [Street]",
     "Street — Zone Focusing for Fast Candid Shots [Street]"
   ],
-  "photography_last": "Portrait — Posing Techniques for Flattering Angles [Portrait]",
+  "photography_last": "Exposure — Metering Modes: Spot vs Matrix vs Center-Weighted [Exposure]",
   "youtube_queue": [
-    "AI 剪輯 — Topaz Video AI：低畫質素材升解析度 [AI剪輯]",
     "Script — 說故事結構：英雄旅程套用在 Vlog [腳本]",
     "Filmora — 轉場效果的選擇與克制使用原則 [Filmora]",
     "生活 — 生活 Vlog 的剪輯節奏：快切 vs 留白 [生活]"
   ],
-  "youtube_last": "Filmora — 音樂與音效庫：免版權素材直接使用 [Filmora]"
+  "youtube_last": "AI 剪輯 — Topaz Video AI：低畫質素材升解析度 [AI剪輯]"
 }
