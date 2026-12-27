@@ -1,6 +1,5 @@
 {
   "finance_queue": [
-    "Free Cash Flow (FCF)",
     "Dividend Yield and Payout Ratio",
     "The VIX (Fear Index)",
     "Revenue vs. Net Income",
@@ -18,9 +17,8 @@
     "How to read an earnings report",
     "Market Capitalization tiers (Large/Mid/Small cap)"
   ],
-  "finance_last": "Short Interest and Days to Cover",
+  "finance_last": "Free Cash Flow (FCF)",
   "leetcode_queue": [
-    "20. Valid Parentheses [Stack]",
     "238. Product of Array Except Self [Arrays & Hashing]",
     "155. Min Stack [Stack]",
     "297. Serialize and Deserialize Binary Tree [Trees]",
@@ -83,11 +81,30 @@
     "143. Reorder List [Linked List]",
     "973. K Closest Points to Origin [Heap]"
   ],
-  "leetcode_last": "5. Longest Palindromic Substring [1D DP]",
-  "tech_queue": [],
-  "tech_last": "Blue-Green vs Canary Deployments",
+  "leetcode_last": "20. Valid Parentheses [Stack]",
+  "tech_queue": [
+    "OAuth 2.0 and JWT internals",
+    "API Versioning Strategies",
+    "Event-Driven Architecture",
+    "Caching Strategies (Cache-aside, Write-through, Write-back)",
+    "CQRS and Event Sourcing",
+    "Blue-Green vs Canary Deployments",
+    "Observability: Metrics, Logs, Traces",
+    "Database Indexing Strategies",
+    "Vector Databases and Embeddings",
+    "Database Connection Pooling",
+    "Kubernetes Pod Scheduling",
+    "gRPC vs REST vs GraphQL",
+    "Circuit Breaker Pattern",
+    "Consistent Hashing",
+    "Message Queues (Kafka vs RabbitMQ)",
+    "LLM RAG Architecture",
+    "Distributed Transactions and the Saga Pattern",
+    "Rate Limiting Algorithms (Token Bucket, Leaky Bucket)",
+    "Zero-downtime Database Migrations"
+  ],
+  "tech_last": "CAP Theorem",
   "photography_queue": [
-    "Street — Shooting in Busy Environments without Detection [Street]",
     "Street — Reading Urban Light and Shadows [Street]",
     "Portrait — Sony A7C Eye AF and Face Tracking Technique [Portrait]",
     "Landscape — GND Filter Usage for Exposure Balance [Landscape]",
@@ -136,9 +153,8 @@
     "Street — Lens Choice for Street: 28mm vs 35mm vs 50mm [Street]",
     "Street — Zone Focusing for Fast Candid Shots [Street]"
   ],
-  "photography_last": "Color — Teal and Orange Look: Why It Works [Color Theory]",
+  "photography_last": "Street — Shooting in Busy Environments without Detection [Street]",
   "youtube_queue": [
-    "生活 — 生活 Vlog 的剪輯節奏：快切 vs 留白 [生活]",
     "旅遊 — 旅遊頻道定位：背包客 vs 精緻旅遊 vs 本地探索 [旅遊]",
     "剪輯 — 音頻處理：人聲 EQ / 降噪 / 壓縮基礎 [剪輯]",
     "生活 — 生活頻道如何建立個人品牌與辨識度 [生活]",
@@ -209,5 +225,5 @@
     "旅遊 — 如何在旅途中快速剪輯發短影片 [旅遊]",
     "策略 — 如何用第一個 1000 訂閱打基礎 [策略]"
   ],
-  "youtube_last": "旅遊 — 旅遊影片的 3 幕結構：期待 / 現場 / 反思 [旅遊]"
+  "youtube_last": "生活 — 生活 Vlog 的剪輯節奏：快切 vs 留白 [生活]"
 }
