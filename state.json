@@ -1,6 +1,5 @@
 {
   "finance_queue": [
-    "The VIX (Fear Index)",
     "Revenue vs. Net Income",
     "Index Fund vs. ETF differences",
     "Price-to-Earnings (P/E) Ratio",
@@ -16,9 +15,8 @@
     "How to read an earnings report",
     "Market Capitalization tiers (Large/Mid/Small cap)"
   ],
-  "finance_last": "Dividend Yield and Payout Ratio",
+  "finance_last": "The VIX (Fear Index)",
   "leetcode_queue": [
-    "155. Min Stack [Stack]",
     "297. Serialize and Deserialize Binary Tree [Trees]",
     "371. Sum of Two Integers [Bit Manipulation]",
     "39. Combination Sum [Backtracking]",
@@ -79,9 +77,8 @@
     "143. Reorder List [Linked List]",
     "973. K Closest Points to Origin [Heap]"
   ],
-  "leetcode_last": "238. Product of Array Except Self [Arrays & Hashing]",
+  "leetcode_last": "155. Min Stack [Stack]",
   "tech_queue": [
-    "API Versioning Strategies",
     "Event-Driven Architecture",
     "Caching Strategies (Cache-aside, Write-through, Write-back)",
     "CQRS and Event Sourcing",
@@ -100,9 +97,8 @@
     "Rate Limiting Algorithms (Token Bucket, Leaky Bucket)",
     "Zero-downtime Database Migrations"
   ],
-  "tech_last": "OAuth 2.0 and JWT internals",
+  "tech_last": "API Versioning Strategies",
   "photography_queue": [
-    "Portrait — Sony A7C Eye AF and Face Tracking Technique [Portrait]",
     "Landscape — GND Filter Usage for Exposure Balance [Landscape]",
     "Portrait — Loop Lighting vs Split Lighting [Portrait]",
     "Post — Sharpening and Clarity vs Texture [Post-Processing]",
@@ -149,9 +145,8 @@
     "Street — Lens Choice for Street: 28mm vs 35mm vs 50mm [Street]",
     "Street — Zone Focusing for Fast Candid Shots [Street]"
   ],
-  "photography_last": "Street — Reading Urban Light and Shadows [Street]",
+  "photography_last": "Portrait — Sony A7C Eye AF and Face Tracking Technique [Portrait]",
   "youtube_queue": [
-    "剪輯 — 音頻處理：人聲 EQ / 降噪 / 壓縮基礎 [剪輯]",
     "生活 — 生活頻道如何建立個人品牌與辨識度 [生活]",
     "開箱 — 開箱燈光佈置：讓產品看起來像廣告的技巧 [開箱]",
     "Filmora — 介面導覽與基本剪輯工作流程 [Filmora]",
@@ -220,5 +215,5 @@
     "旅遊 — 如何在旅途中快速剪輯發短影片 [旅遊]",
     "策略 — 如何用第一個 1000 訂閱打基礎 [策略]"
   ],
-  "youtube_last": "旅遊 — 旅遊頻道定位：背包客 vs 精緻旅遊 vs 本地探索 [旅遊]"
+  "youtube_last": "剪輯 — 音頻處理：人聲 EQ / 降噪 / 壓縮基礎 [剪輯]"
 }
