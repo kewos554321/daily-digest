@@ -1,6 +1,5 @@
 {
   "finance_queue": [
-    "Price-to-Earnings (P/E) Ratio",
     "Price-to-Book (P/B) Ratio",
     "Beta and Volatility",
     "Dollar-Cost Averaging (DCA)",
@@ -13,9 +12,8 @@
     "How to read an earnings report",
     "Market Capitalization tiers (Large/Mid/Small cap)"
   ],
-  "finance_last": "Index Fund vs. ETF differences",
+  "finance_last": "Price-to-Earnings (P/E) Ratio",
   "leetcode_queue": [
-    "39. Combination Sum [Backtracking]",
     "2. Add Two Numbers [Linked List]",
     "239. Sliding Window Maximum [Sliding Window]",
     "74. Search a 2D Matrix [Binary Search]",
@@ -73,9 +71,8 @@
     "143. Reorder List [Linked List]",
     "973. K Closest Points to Origin [Heap]"
   ],
-  "leetcode_last": "371. Sum of Two Integers [Bit Manipulation]",
+  "leetcode_last": "39. Combination Sum [Backtracking]",
   "tech_queue": [
-    "CQRS and Event Sourcing",
     "Blue-Green vs Canary Deployments",
     "Observability: Metrics, Logs, Traces",
     "Database Indexing Strategies",
@@ -91,9 +88,8 @@
     "Rate Limiting Algorithms (Token Bucket, Leaky Bucket)",
     "Zero-downtime Database Migrations"
   ],
-  "tech_last": "Caching Strategies (Cache-aside, Write-through, Write-back)",
+  "tech_last": "CQRS and Event Sourcing",
   "photography_queue": [
-    "Post — Sharpening and Clarity vs Texture [Post-Processing]",
     "Gear — Flash Photography: TTL vs Manual Mode [Gear]",
     "Composition — Golden Ratio vs Rule of Thirds [Composition]",
     "Sony A7C — Silent Shooting and Anti-Distortion Shutter [Sony A7C]",
@@ -137,9 +133,8 @@
     "Street — Lens Choice for Street: 28mm vs 35mm vs 50mm [Street]",
     "Street — Zone Focusing for Fast Candid Shots [Street]"
   ],
-  "photography_last": "Portrait — Loop Lighting vs Split Lighting [Portrait]",
+  "photography_last": "Post — Sharpening and Clarity vs Texture [Post-Processing]",
   "youtube_queue": [
-    "Filmora — 介面導覽與基本剪輯工作流程 [Filmora]",
     "生活 — 如何拍「一個人生活」Vlog：獨居 / 自炊 / 日常 [生活]",
     "策略 — 社群媒體導流：IG / TikTok 與 YouTube 聯動 [策略]",
     "Script — 如何在 60 秒內完成完整 Short 腳本 [腳本]",
@@ -205,5 +200,5 @@
     "旅遊 — 如何在旅途中快速剪輯發短影片 [旅遊]",
     "策略 — 如何用第一個 1000 訂閱打基礎 [策略]"
   ],
-  "youtube_last": "開箱 — 開箱燈光佈置：讓產品看起來像廣告的技巧 [開箱]"
+  "youtube_last": "Filmora — 介面導覽與基本剪輯工作流程 [Filmora]"
 }
