@@ -1,6 +1,5 @@
 {
   "finance_queue": [
-    "Price-to-Book (P/B) Ratio",
     "Beta and Volatility",
     "Dollar-Cost Averaging (DCA)",
     "Enterprise Value (EV) and EV/EBITDA",
@@ -12,9 +11,8 @@
     "How to read an earnings report",
     "Market Capitalization tiers (Large/Mid/Small cap)"
   ],
-  "finance_last": "Price-to-Earnings (P/E) Ratio",
+  "finance_last": "Price-to-Book (P/B) Ratio",
   "leetcode_queue": [
-    "2. Add Two Numbers [Linked List]",
     "239. Sliding Window Maximum [Sliding Window]",
     "74. Search a 2D Matrix [Binary Search]",
     "695. Max Area of Island [Graphs]",
@@ -71,9 +69,8 @@
     "143. Reorder List [Linked List]",
     "973. K Closest Points to Origin [Heap]"
   ],
-  "leetcode_last": "39. Combination Sum [Backtracking]",
+  "leetcode_last": "2. Add Two Numbers [Linked List]",
   "tech_queue": [
-    "Blue-Green vs Canary Deployments",
     "Observability: Metrics, Logs, Traces",
     "Database Indexing Strategies",
     "Vector Databases and Embeddings",
@@ -88,9 +85,8 @@
     "Rate Limiting Algorithms (Token Bucket, Leaky Bucket)",
     "Zero-downtime Database Migrations"
   ],
-  "tech_last": "CQRS and Event Sourcing",
+  "tech_last": "Blue-Green vs Canary Deployments",
   "photography_queue": [
-    "Gear — Flash Photography: TTL vs Manual Mode [Gear]",
     "Composition — Golden Ratio vs Rule of Thirds [Composition]",
     "Sony A7C — Silent Shooting and Anti-Distortion Shutter [Sony A7C]",
     "Gear — ND Filter Strengths: 3-Stop vs 6-Stop vs 10-Stop [Gear]",
@@ -133,9 +129,8 @@
     "Street — Lens Choice for Street: 28mm vs 35mm vs 50mm [Street]",
     "Street — Zone Focusing for Fast Candid Shots [Street]"
   ],
-  "photography_last": "Post — Sharpening and Clarity vs Texture [Post-Processing]",
+  "photography_last": "Gear — Flash Photography: TTL vs Manual Mode [Gear]",
   "youtube_queue": [
-    "生活 — 如何拍「一個人生活」Vlog：獨居 / 自炊 / 日常 [生活]",
     "策略 — 社群媒體導流：IG / TikTok 與 YouTube 聯動 [策略]",
     "Script — 如何在 60 秒內完成完整 Short 腳本 [腳本]",
     "旅遊 — 日本 / 泰國 / 歐洲各地常見爆款旅遊影片分析 [旅遊]",
@@ -200,5 +195,5 @@
     "旅遊 — 如何在旅途中快速剪輯發短影片 [旅遊]",
     "策略 — 如何用第一個 1000 訂閱打基礎 [策略]"
   ],
-  "youtube_last": "Filmora — 介面導覽與基本剪輯工作流程 [Filmora]"
+  "youtube_last": "生活 — 如何拍「一個人生活」Vlog：獨居 / 自炊 / 日常 [生活]"
 }
